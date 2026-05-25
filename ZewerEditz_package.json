@@ -1,0 +1,36 @@
+{
+  "name": "zewereditz-youtube-platform",
+  "version": "1.0.0",
+  "description": "ZewerEditz - YouTube Full Guide Sales Platform with UPI & Razorpay Payment",
+  "main": "ZewerEditz_Backend.js",
+  "scripts": {
+    "start": "node ZewerEditz_Backend.js",
+    "dev": "nodemon ZewerEditz_Backend.js",
+    "test": "echo \"Testing server\" && exit 0"
+  },
+  "keywords": [
+    "youtube",
+    "growth",
+    "course",
+    "pdf",
+    "ecommerce",
+    "upi",
+    "razorpay",
+    "payment",
+    "zewereditz"
+  ],
+  "author": "ZewerEditz",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1",
+    "nodemailer": "^6.9.7",
+    "body-parser": "^1.20.2",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
